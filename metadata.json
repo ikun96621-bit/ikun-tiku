@@ -1,0 +1,6 @@
+{
+  "name": "刷题宝",
+  "description": "一款简洁美观、支持分类、智能纠错与AI辅助解析的刷题与知识巩固神器。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

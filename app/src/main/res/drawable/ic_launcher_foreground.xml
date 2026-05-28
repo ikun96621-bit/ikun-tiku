@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Hovering Graduation Cap (Mortarboard) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,23 L80,31 L54,39 L28,31 Z" />
+    
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,35.5 L40,43 C40,47 44,49 54,49 C64,49 68,47 68,43 L68,35.5 C68,35.5 63,38 54,38 C45,38 40,35.5 40,35.5 Z" />
+        
+    <!-- Tassel -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M72,31.5 L74,38 L76,44 L78,44 L76,38 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M75,44 L79,44 L79,48 L75,48 Z" />
+
+    <!-- Open Book -->
+    <!-- Left Page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,56 C44,53 34,53 26,56 L26,76 C34,73 44,73 52,76 Z" />
+        
+    <!-- Right Page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,56 C64,53 74,53 82,56 L82,76 C74,73 64,73 56,76 Z" />
+
+    <!-- Bookmark Strap / Middle Spine -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M53,55 L55,55 L55,79 L53,77 Z" />
+
+    <!-- Big Checkmark overlying for practice achievement concept -->
+    <path
+        android:fillColor="#3DDC84"
+        android:pathData="M60,61 L64,65 L76,53 L79,56 L64,71 L57,64 Z" />
+</vector>
